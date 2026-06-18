@@ -1,0 +1,33 @@
+{
+  "name": "lux-travel-planner",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.14",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^10.12.16",
+    "howler": "^2.2.3",
+    "lucide-react": "^0.270.0",
+    "next": "14.0.0",
+    "postcss": "^8.4.23",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "shadcn-ui": "^1.0.0",
+    "three": "^0.158.0",
+    "@react-three/fiber": "^9.0.0",
+    "@react-three/drei": "^11.0.0",
+    "tailwindcss": "^3.4.8",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.5.0",
+    "@types/react": "18.2.28",
+    "typescript": "5.5.0"
+  }
+}
